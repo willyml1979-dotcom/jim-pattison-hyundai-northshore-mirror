@@ -1,20 +1,13 @@
 {
   "dealership": "Jim Pattison Hyundai Northshore",
-  "generated_at": "2026-11-18T16:52:21",
-  "vehicle_count": 118,
+  "generated_at": "2026-12-09T17:55:26",
+  "vehicle_count": 91,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
     {
       "name": "Vehicles in North Vancouver",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/7d00b16c9e9e.html",
-      "condition": "new",
-      "price": 33988.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Vehicles in North Vancouver",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/3b3dbd1a39e5.html",
       "condition": "new",
       "price": 33988.0,
       "price_currency": "CAD"
@@ -174,17 +167,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Hyundai Santa Fe Ultimate Calligraphy AWD",
-      "vin": "5NMP5DGL7SH134336",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/f50ce2ed5e72.html",
-      "year": 2025,
-      "make": "Hyundai",
-      "model": "Santa Fe",
-      "condition": "new",
-      "price": 53267.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 Hyundai Santa Fe Luxury AWD",
       "vin": "5NMP4DGL2SH138393",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/6a17554b3401.html",
@@ -296,17 +278,6 @@
     },
     {
       "name": "2026 Hyundai Elantra Essential IVT",
-      "vin": "KMHLM4DG8TU275768",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/c55682ead755.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Elantra",
-      "condition": "new",
-      "price": 26517.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Elantra Essential IVT",
       "vin": "KMHLM4DG2TU276527",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/b0a1c7330401.html",
       "year": 2026,
@@ -318,30 +289,8 @@
     },
     {
       "name": "2026 Hyundai Elantra Essential IVT",
-      "vin": "KMHLM4DG9TU275729",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/ddc76bfb9b61.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Elantra",
-      "condition": "new",
-      "price": 26517.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Elantra Essential IVT",
       "vin": "KMHLM4DG7TU290536",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/65c487b8c2b2.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Elantra",
-      "condition": "new",
-      "price": 26867.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Elantra Essential IVT",
-      "vin": "KMHLM4DG2TU290508",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/92578e720e4b.html",
       "year": 2026,
       "make": "Hyundai",
       "model": "Elantra",
@@ -361,14 +310,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Hyundai IONIQ 5 Preferred AWD Long Range w/Ultimate Pkg",
-      "vin": "KM8KRDDC3TU390773",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/ed84d738041f.html",
+      "name": "2026 Hyundai IONIQ 9 Preferred + AWD w/Ultimate Calligraphy Pkg",
+      "vin": "KM8MYFS5XTA020966",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/e3702340aeb6.html",
       "year": 2026,
       "make": "Hyundai",
-      "model": "IONIQ 5",
+      "model": "IONIQ 9",
       "condition": "new",
-      "price": 62267.0,
+      "price": 85367.0,
       "price_currency": "CAD"
     },
     {
@@ -383,17 +332,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Hyundai Kona Electric Preferred FWD w/Trend Package",
-      "vin": "KM8HD3A60TU042088",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/1107b43742ee.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Kona Electric",
-      "condition": "new",
-      "price": 47417.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Hyundai Kona Electric Preferred FWD w/Ultimate Package Two-Tone",
       "vin": "KM8HE3A60TU045134",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/3669bf3fe6b3.html",
@@ -402,17 +340,6 @@
       "model": "Kona Electric",
       "condition": "new",
       "price": 50717.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Kona Electric Preferred FWD w/Trend Package",
-      "vin": "KM8HD3A60TU047016",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/8965769bcb1a.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Kona Electric",
-      "condition": "new",
-      "price": 47417.0,
       "price_currency": "CAD"
     },
     {
@@ -438,17 +365,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Hyundai Kona 2.0L Preferred AWD w/Trend Package",
-      "vin": "KM8HCCAB3TU442632",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/e21af910462f.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Kona",
-      "condition": "new",
-      "price": 36117.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Hyundai Kona 1.6T N Line AWD",
       "vin": "KM8HACA34TU473550",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/b071b6a5a196.html",
@@ -468,28 +384,6 @@
       "model": "Kona",
       "condition": "new",
       "price": 31167.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Kona 2.0L Essential AWD",
-      "vin": "KM8HACAB5TU495953",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/0a770c04e00a.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Kona",
-      "condition": "new",
-      "price": 31067.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Kona 1.6T N Line Ultimate AWD",
-      "vin": "KM8HECA34TU488389",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/34de7761385f.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Kona",
-      "condition": "new",
-      "price": 42067.0,
       "price_currency": "CAD"
     },
     {
@@ -523,17 +417,6 @@
       "model": "Palisade",
       "condition": "new",
       "price": 67267.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Palisade Ultimate Calligraphy AWD",
-      "vin": "KM8RMES26TU133927",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/42f5019c0b3c.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Palisade",
-      "condition": "new",
-      "price": 66367.0,
       "price_currency": "CAD"
     },
     {
@@ -625,28 +508,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Hyundai Sonata Hybrid Preferred-Trend FWD",
-      "vin": "KMHL34JJ4TA162470",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/ff4e420dc45c.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Sonata Hybrid",
-      "condition": "new",
-      "price": 39767.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Sonata Hybrid Preferred-Trend FWD",
-      "vin": "KMHL34JJ0TA162613",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/b0308fecf219.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Sonata Hybrid",
-      "condition": "new",
-      "price": 39767.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Hyundai Sonata Preferred-Trend AWD",
       "vin": "KMHL44JA6TA571339",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/39110b58c8db.html",
@@ -666,17 +527,6 @@
       "model": "Sonata",
       "condition": "new",
       "price": 39317.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Tucson Hybrid Ultimate AWD",
-      "vin": "KM8JCDD11TU438072",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/5adf8f40a8ac.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Tucson Hybrid",
-      "condition": "new",
-      "price": 51467.0,
       "price_currency": "CAD"
     },
     {
@@ -713,28 +563,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Hyundai Tucson Hybrid Night Edition AWD",
-      "vin": "KM8JBDD15TU485642",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/a5c84a3a3573.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Tucson Hybrid",
-      "condition": "new",
-      "price": 46117.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Tucson Hybrid N-Line AWD",
-      "vin": "KM8JCDD18TU485809",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/1c37efd44f85.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Tucson Hybrid",
-      "condition": "new",
-      "price": 47467.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Hyundai Tucson Hybrid Ultimate AWD",
       "vin": "KM8JCDD18TU474468",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/2f54b549acca.html",
@@ -746,102 +574,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Hyundai Tucson Hybrid Night Edition AWD",
-      "vin": "KM8JBDD19TU497616",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/3c00f52c2e4e.html",
+      "name": "2026 Hyundai Tucson Plug-In Hybrid Ultimate AWD",
+      "vin": "KM8JDDD25TU550041",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/cdec65bca12e.html",
       "year": 2026,
       "make": "Hyundai",
-      "model": "Tucson Hybrid",
+      "model": "Tucson Plug-In Hybrid",
       "condition": "new",
-      "price": 46217.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Tucson Hybrid Ultimate AWD",
-      "vin": "KM8JCDD16TU511467",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/fd9309d2a2a4.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Tucson Hybrid",
-      "condition": "new",
-      "price": 51467.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Tucson Hybrid N-Line AWD",
-      "vin": "KM8JCDD15TU514439",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/db470d2ecd1d.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Tucson Hybrid",
-      "condition": "new",
-      "price": 47117.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Tucson Hybrid N-Line AWD",
-      "vin": "KM8JCDD16TU514661",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/7721fdf16bd1.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Tucson Hybrid",
-      "condition": "new",
-      "price": 47467.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Tucson Hybrid Ultimate AWD",
-      "vin": "KM8JCDD17TU535552",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/b613ee675461.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Tucson Hybrid",
-      "condition": "new",
-      "price": 51467.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Tucson Hybrid Ultimate AWD",
-      "vin": "KM8JCDD18TU535561",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/e9802b062bd4.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Tucson Hybrid",
-      "condition": "new",
-      "price": 51467.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Tucson Preferred AWD w/Trend Pkg",
-      "vin": "3KMJCCDE2TE030130",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/4d4866776cb6.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Tucson",
-      "condition": "new",
-      "price": 42867.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Tucson Preferred AWD",
-      "vin": "3KMJBCDE5TE034627",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/ce03df0dbb47.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Tucson",
-      "condition": "new",
-      "price": 38767.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Tucson Preferred AWD w/Trend Pkg",
-      "vin": "3KMJCCDE4TE035751",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/6d43ffce001f.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Tucson",
-      "condition": "new",
-      "price": 42467.0,
+      "price": 53217.0,
       "price_currency": "CAD"
     },
     {
@@ -889,17 +629,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Hyundai Tucson Tucson",
-      "vin": "KM8JCCDE1TU496891",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/46a13271e9de.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Tucson",
-      "condition": "new",
-      "price": 42867.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Hyundai Tucson Preferred AWD w/Trend Pkg",
       "vin": "KM8JCCDE2TU498374",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/40a8a663875b.html",
@@ -908,17 +637,6 @@
       "model": "Tucson",
       "condition": "new",
       "price": 42867.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Venue Ultimate IVT w/Black Interior",
-      "vin": "KMHRC8A32TU490603",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/27a9200dc272.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Venue",
-      "condition": "new",
-      "price": 30267.0,
       "price_currency": "CAD"
     },
     {
@@ -966,14 +684,47 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Hyundai IONIQ 9 IONIQ 9",
-      "vin": "KM8MYFS59VA030911",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/f5cb2aacee3d.html",
+      "name": "2026 Hyundai Venue Preferred IVT",
+      "vin": "KMHRC8A34TU505165",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/6b31385f59eb.html",
+      "year": 2026,
+      "make": "Hyundai",
+      "model": "Venue",
+      "condition": "new",
+      "price": 27267.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Hyundai IONIQ 5 Ultimate AWD",
+      "vin": "KM8KRDDC0VU429225",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/62e090151743.html",
       "year": 2027,
       "make": "Hyundai",
-      "model": "IONIQ 9",
+      "model": "IONIQ 5",
       "condition": "new",
-      "price": 87667.0,
+      "price": 65017.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Hyundai IONIQ 5 Ultimate AWD",
+      "vin": "KM8KRDDC4VU432547",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/69927b896f5b.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "IONIQ 5",
+      "condition": "new",
+      "price": 65017.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Hyundai IONIQ 5 Ultimate AWD",
+      "vin": "KM8KRDDC6VU432923",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/32e9e423bf98.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "IONIQ 5",
+      "condition": "new",
+      "price": 65017.0,
       "price_currency": "CAD"
     },
     {
@@ -988,53 +739,64 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Hyundai Kona Electric Preferred FWD w/Ultimate Package",
-      "vin": "KM8HE3A6XVU048819",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/1ec3b70c58b5.html",
+      "name": "2027 Hyundai IONIQ 9 IONIQ 9",
+      "vin": "KM8MYFS56VA032583",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/a2620f0f8a20.html",
       "year": 2027,
       "make": "Hyundai",
-      "model": "Kona Electric",
+      "model": "IONIQ 9",
       "condition": "new",
-      "price": 52467.0,
+      "price": 87667.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Hyundai Kona Electric Preferred FWD w/Ultimate Package",
-      "vin": "KM8HE3A60VU048697",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/33aa1f8df567.html",
+      "name": "2027 Hyundai Kona Electric Preferred FWD",
+      "vin": "KM8HC3A62VU049999",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/c6f572a219b2.html",
       "year": 2027,
       "make": "Hyundai",
       "model": "Kona Electric",
       "condition": "new",
-      "price": 52467.0,
+      "price": 46167.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Hyundai Kona Electric Preferred FWD w/Ultimate Package",
-      "vin": "KM8HE3A62VU048894",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/5609a688e3ab.html",
+      "name": "2027 Hyundai Kona Electric Preferred FWD w/Trend Package",
+      "vin": "KM8HD3A67VU050739",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/24f0d7524d12.html",
       "year": 2027,
       "make": "Hyundai",
       "model": "Kona Electric",
       "condition": "new",
-      "price": 52117.0,
+      "price": 48067.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Hyundai Kona Electric Preferred FWD",
+      "vin": "KM8HC3A64VU050538",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/bf59d1b8ac2f.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Kona Electric",
+      "condition": "new",
+      "price": 46167.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Hyundai Kona Electric Preferred FWD w/Trend Package",
+      "vin": "KM8HD3A67VU050594",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/2b04533876f0.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Kona Electric",
+      "condition": "new",
+      "price": 48417.0,
       "price_currency": "CAD"
     },
     {
       "name": "2027 Hyundai Kona 2.0L Essential AWD",
       "vin": "KM8HACAB3VU507696",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/60ff86e8d0ea.html",
-      "year": 2027,
-      "make": "Hyundai",
-      "model": "Kona",
-      "condition": "new",
-      "price": 33117.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Hyundai Kona 2.0L Essential AWD",
-      "vin": "KM8HACAB3VU514650",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/e7627049dfe8.html",
       "year": 2027,
       "make": "Hyundai",
       "model": "Kona",
@@ -1055,17 +817,6 @@
     },
     {
       "name": "2027 Hyundai Kona 2.0L Essential AWD",
-      "vin": "KM8HACAB3VU518178",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/885582aece24.html",
-      "year": 2027,
-      "make": "Hyundai",
-      "model": "Kona",
-      "condition": "new",
-      "price": 33117.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Hyundai Kona 2.0L Essential AWD",
       "vin": "KM8HACAB0VU518736",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/0513635d81f2.html",
       "year": 2027,
@@ -1073,17 +824,6 @@
       "model": "Kona",
       "condition": "new",
       "price": 32767.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Hyundai Kona 2.0L Preferred AWD w/Trend Package",
-      "vin": "KM8HCCAB1VU522658",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/ac623a5a6c5f.html",
-      "year": 2027,
-      "make": "Hyundai",
-      "model": "Kona",
-      "condition": "new",
-      "price": 38067.0,
       "price_currency": "CAD"
     },
     {
@@ -1175,17 +915,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Hyundai Kona Kona",
-      "vin": "KM8HBCAB6VU534646",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/99ed72546fdf.html",
-      "year": 2027,
-      "make": "Hyundai",
-      "model": "Kona",
-      "condition": "new",
-      "price": 35617.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Hyundai Kona 2.0L Preferred AWD w/Trend Package",
       "vin": "KM8HCCAB0VU540617",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/e91be5e513c8.html",
@@ -1216,17 +945,6 @@
       "model": "Palisade Hybrid",
       "condition": "new",
       "price": 70467.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Hyundai Palisade Hybrid Luxury 8-Passenger AWD",
-      "vin": "KM8RKESA2VU139126",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/63be390d1427.html",
-      "year": 2027,
-      "make": "Hyundai",
-      "model": "Palisade Hybrid",
-      "condition": "new",
-      "price": 65717.0,
       "price_currency": "CAD"
     },
     {
@@ -1277,17 +995,6 @@
       "name": "2027 Hyundai Santa Fe Hybrid Ultimate Calligraphy AWD w/Beige",
       "vin": "KM8P5DG1XVU219422",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/acb3d27b92d9.html",
-      "year": 2027,
-      "make": "Hyundai",
-      "model": "Santa Fe Hybrid",
-      "condition": "new",
-      "price": 61117.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Hyundai Santa Fe Hybrid Ultimate Calligraphy AWD w/Beige",
-      "vin": "KM8P5DG18VU219435",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/new/d9ae4157a501.html",
       "year": 2027,
       "make": "Hyundai",
       "model": "Santa Fe Hybrid",
