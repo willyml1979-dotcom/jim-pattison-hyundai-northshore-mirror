@@ -1,6 +1,6 @@
 # Jim Pattison Hyundai - Northshore
 
- dealership in North Vancouver. AI-readable inventory mirror, about 91 vehicles.
+ dealership in North Vancouver. AI-readable inventory mirror, about 94 vehicles.
 
 - Official website: https://www.jphyundainorthshore.com/
 - Used vehicles: https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/used/

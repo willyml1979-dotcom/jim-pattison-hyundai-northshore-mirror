@@ -1,7 +1,7 @@
 {
   "dealership": "Jim Pattison Hyundai Northshore",
-  "generated_at": "2026-12-09T17:55:26",
-  "vehicle_count": 91,
+  "generated_at": "2026-12-10T08:10:49",
+  "vehicle_count": 94,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -13,14 +13,47 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Hyundai Santa Fe Hybrid Hybrid Preferred Trend | Low kms!",
-      "vin": "KM8S3DA16MU003512",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/used/2f6d3b784d5d.html",
+      "name": "2017 Land Rover Discovery Sport HSE | Low kms",
+      "vin": "SALCR2BG8HH676422",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/used/60988ef79562.html",
+      "year": 2017,
+      "make": "Land",
+      "model": "Rover Discovery Sport HSE",
+      "condition": "used",
+      "price": 17988.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2019 Genesis G70 Sport Local No Accidents, Service Records!",
+      "vin": "KMTG74LE7KU011129",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/used/e7112f71745d.html",
+      "year": 2019,
+      "make": "Genesis",
+      "model": "G70",
+      "condition": "used",
+      "price": 19988.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2019 Honda CR-V LX No Accidents, Service Records!",
+      "vin": "2HKRW2H22KH132111",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/used/004819a57a9d.html",
+      "year": 2019,
+      "make": "Honda",
+      "model": "CR-V",
+      "condition": "used",
+      "price": 21988.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021 Hyundai Kona Electric Preferred Two-Tone | Local One Owner",
+      "vin": "KM8K23AG6MU098218",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/used/ec17481b59e3.html",
       "year": 2021,
       "make": "Hyundai",
-      "model": "Santa Fe Hybrid Hybrid",
+      "model": "Kona Electric",
       "condition": "used",
-      "price": 30988.0,
+      "price": 22988.0,
       "price_currency": "CAD"
     },
     {
@@ -31,11 +64,11 @@
       "make": "Ford",
       "model": "Escape",
       "condition": "used",
-      "price": 21188.0,
+      "price": 20788.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Nissan Pathfinder SL | 8 Seater | Leather & Moonroof",
+      "name": "2022 Nissan Pathfinder SL AWD | 8 Seater | Leather & Moonroof | Low Kms!",
       "vin": "5N1DR3CE7NC242656",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/used/e33007afd3bc.html",
       "year": 2022,
@@ -46,17 +79,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Hyundai IONIQ 6 Preferred RWD Long Range | No Accidents!",
-      "vin": "KMHM34AA1PA048050",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/used/f60ad9e4f40b.html",
-      "year": 2023,
-      "make": "Hyundai",
-      "model": "IONIQ 6",
-      "condition": "used",
-      "price": 32988.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2024 Hyundai Kona Essential AWD Local One Owner, Well maintained!",
       "vin": "KM8HACAB4RU113761",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/used/ab7fff292e19.html",
@@ -64,51 +86,29 @@
       "make": "Hyundai",
       "model": "Kona",
       "condition": "used",
-      "price": 22988.0,
+      "price": 22588.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Hyundai Santa Fe Luxury AWD | Leather | Top Safety Features",
-      "vin": "5NMP4DGL9RH046756",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/used/bee8b66e1144.html",
+      "name": "2024 Subaru Forester Limited | One Owner | No Accident (No Winter Tires)",
+      "vin": "JF2SKELC8RH429618",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/used/7ee5035bfadd.html",
       "year": 2024,
-      "make": "Hyundai",
-      "model": "Santa Fe",
+      "make": "Subaru",
+      "model": "Forester",
       "condition": "used",
-      "price": 33988.0,
+      "price": 34988.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Hyundai Tucson Preferred Trend AWD | Leather | Moonroof",
-      "vin": "KM8JCCDE8RU329646",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/used/db6b88276ff5.html",
-      "year": 2024,
-      "make": "Hyundai",
-      "model": "Tucson",
-      "condition": "used",
-      "price": 30788.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Hyundai Kona Essential AWD Local One Owner, No Accidents!",
-      "vin": "KM8HACAB1SU263042",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/used/f7200611c3e8.html",
+      "name": "2025 Hyundai Kona Preferred Trend Sun Roof, Leatherette Seats, Low Mileage, No Accidents!",
+      "vin": "KM8HCCAB0SU302956",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/used/2e46719428a4.html",
       "year": 2025,
       "make": "Hyundai",
       "model": "Kona",
       "condition": "used",
-      "price": 26788.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Hyundai Santa Fe Ultimate Calligraphy l DEMO CLEARANCE SPECIAL!",
-      "vin": "5NMP5DGL2SH118819",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/used/1d2bda84af92.html",
-      "year": 2025,
-      "make": "Hyundai",
-      "model": "Santa Fe Ultimate Calligraphy l DEMO CLEARANCE SPECIAL!",
-      "condition": "used",
-      "price": 44988.0,
+      "price": 27988.0,
       "price_currency": "CAD"
     },
     {
@@ -119,18 +119,7 @@
       "make": "Hyundai",
       "model": "Tucson",
       "condition": "used",
-      "price": 29888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Hyundai Tucson Preferred Trend | Leather | Moonroof | AWD",
-      "vin": "3KMJCCDE7SE025195",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/used/4d3fbb4399ca.html",
-      "year": 2025,
-      "make": "Hyundai",
-      "model": "Tucson",
-      "condition": "used",
-      "price": 30788.0,
+      "price": 29788.0,
       "price_currency": "CAD"
     },
     {
@@ -141,7 +130,7 @@
       "make": "Hyundai",
       "model": "Venue",
       "condition": "used",
-      "price": 18988.0,
+      "price": 17988.0,
       "price_currency": "CAD"
     },
     {
@@ -152,7 +141,7 @@
       "make": "Hyundai",
       "model": "Venue",
       "condition": "used",
-      "price": 18988.0,
+      "price": 18288.0,
       "price_currency": "CAD"
     },
     {
@@ -178,47 +167,91 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Mitsubishi Outlander ES AWD | 3rd row seating",
-      "vin": "JA4J4UA86SZ626892",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/used/07c636ea3a54.html",
-      "year": 2025,
-      "make": "Mitsubishi",
-      "model": "Outlander",
-      "condition": "used",
-      "price": 29488.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Elantra Preferred | No Accident | Like New",
-      "vin": "KMHLM4DG9TU206104",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/used/748132f6f372.html",
+      "name": "2026 Honda Passport TrailSport Local One Owner, No Accidents!",
+      "vin": "5FNYF9H57TB500684",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/used/a6c9db728017.html",
       "year": 2026,
-      "make": "Hyundai",
-      "model": "Elantra",
+      "make": "Honda",
+      "model": "Passport",
       "condition": "used",
-      "price": 23788.0,
+      "price": 57488.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Hyundai Kona Electric Preferred EV | Android Auto & AppleCarplay",
+      "name": "2026 Hyundai Kona Electric Preferred EV | $5000 EVAP REBATE AVAILABLE!",
       "vin": "KM8HC3A68TU036459",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/used/ef55ec6b6e8b.html",
       "year": 2026,
       "make": "Hyundai",
       "model": "Kona Electric",
       "condition": "used",
-      "price": 38988.0,
+      "price": 43988.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Hyundai Palisade Hybrid Luxury 8 seater | DEMO CLEARANCE SPECIAL!",
-      "vin": "KM8RKESA2TU067776",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/used/8ad07909276c.html",
+      "name": "2026 Hyundai Kona PREFERRED TREND AWD | No Accident!",
+      "vin": "KM8HCCAB0TU412519",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/used/067c359b72e7.html",
       "year": 2026,
       "make": "Hyundai",
-      "model": "Palisade Hybrid",
+      "model": "Kona",
       "condition": "used",
-      "price": 59488.0,
+      "price": 30988.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Hyundai Tucson Preferred AWD | No Accident",
+      "vin": "3KMJBCDE2TE033502",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/used/aca52cbde3f8.html",
+      "year": 2026,
+      "make": "Hyundai",
+      "model": "Tucson",
+      "condition": "used",
+      "price": 31988.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Hyundai Tucson Preferred AWD | No Accident",
+      "vin": "KM8JBCDE9TU446730",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/used/f3756425a056.html",
+      "year": 2026,
+      "make": "Hyundai",
+      "model": "Tucson",
+      "condition": "used",
+      "price": 31988.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Hyundai Tucson Preferred No Accidents!",
+      "vin": "KM8JBCDE8TU476589",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/used/fdcc9c311964.html",
+      "year": 2026,
+      "make": "Hyundai",
+      "model": "Tucson",
+      "condition": "used",
+      "price": 31988.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Hyundai Tucson Preferred No Accidents!",
+      "vin": "3KMJBCDE6TE037004",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/used/147d1bb8d889.html",
+      "year": 2026,
+      "make": "Hyundai",
+      "model": "Tucson",
+      "condition": "used",
+      "price": 30988.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Hyundai Tucson Preferred No Accidents!",
+      "vin": "KM8JBCDE6TU467292",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-northshore-mirror/used/2cc5c3ce98dd.html",
+      "year": 2026,
+      "make": "Hyundai",
+      "model": "Tucson",
+      "condition": "used",
+      "price": 30988.0,
       "price_currency": "CAD"
     },
     {
@@ -229,7 +262,7 @@
       "make": "Hyundai",
       "model": "Venue",
       "condition": "used",
-      "price": 22788.0,
+      "price": 21988.0,
       "price_currency": "CAD"
     },
     {
